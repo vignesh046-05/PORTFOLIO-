@@ -52,3 +52,7 @@ Passionate software developer focused on improving my skills and building real-w
 ## 🌐 Connect With Me
 - 📧 Email: your-email@example.com  
 - 💼 LinkedIn: https://www
+
+
+## 💥 friends
+- Bestfriend: Praneesh 
